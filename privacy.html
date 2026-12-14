@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How the Winterglass Mac app handles data locally and how to manage its privacy controls.">
+<meta name="referrer" content="no-referrer">
+<title>Winterglass · Privacy policy | 镜冬 · 隐私政策</title>
+<script>
+(() => {
+  function selectLanguage() {
+    const language = (navigator.languages || [navigator.language]).find(tag => /^(zh|en)(-|$)/i.test(tag)) || 'en';
+    const chinese = location.hash === '#zh' || (location.hash !== '#en' && /^zh/i.test(language));
+    document.documentElement.lang = chinese ? 'zh-Hans' : 'en';
+    document.title = chinese ? '镜冬 · 隐私政策' : 'Winterglass · Privacy policy';
+  }
+  selectLanguage();
+  window.addEventListener('hashchange', selectLanguage);
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page" id="en" lang="en">
+<header>
+  <a class="wordmark" href="index.html#en"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path id="crystal-en" d="M16 2v28M12 5l4 4 4-4m-8 22 4-4 4 4"/><use href="#crystal-en" transform="rotate(60 16 16)"/><use href="#crystal-en" transform="rotate(120 16 16)"/></svg>Winterglass</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html#en">Support</a>
+    <a href="privacy.html#en" aria-current="page">Privacy</a>
+    <a class="language" lang="zh-Hans" href="#zh">简体中文</a>
+  </nav>
+</header>
+<main class="policy">
+<article>
+  <p class="kicker">Winterglass for macOS · 1.3.0</p>
+  <h1>Privacy policy</h1>
+  <p>Updated <time datetime="2026-12-14">December 14, 2026</time></p>
+  <p class="intro">Winterglass processes data on your Mac. It works offline without an account and includes no ads or third-party analytics. The app does not connect to the internet, track you or send personal information to the developer or third parties.</p>
+<h2>How automatic snowfall works</h2><p>Adjust Snowfall Automatically is on by default. Winterglass uses the total counts of mouse, scroll and keyboard events provided by macOS, together with changes in the active app, windows and Spaces. It checks process and window IDs, window levels, visibility and bounds to tell when only the desktop is visible.</p><p>The app does not read typed text or window titles, capture screen images or save an activity history. It holds counters and temporary state in memory. Turn off Adjust Snowfall Automatically in the snowflake menu to stop sampling and clear that state.</p>
+<h2>Pointer position</h2><p>Pointer Effects uses the pointer location to shift the view and create ripples on the lake. Show Snow Above Windows also uses that location to fade nearby flakes. The two controls work independently. Turn both off to disable both pointer effects.</p>
+<h2>Graphics and system status</h2><p>Winterglass adjusts graphics quality and frame rate according to the power source, Low Power Mode, battery warnings and thermal conditions. Display size and window visibility help determine what to draw. Animation pauses when the Mac locks or sleeps, or when the display sleeps.</p>
+<h2>What stays on your Mac</h2><p>The app saves your color palette, snowfall, graphics quality and feature preferences on this Mac. You can change them from the menu bar. Quitting stops rendering and activity sampling, clears temporary state and keeps your preferences for next time. The developer holds no cloud profile for you to access or delete.</p>
+<h2>Visiting this site and asking for help</h2><p>These support and privacy pages use GitHub Pages, separately from the Mac app. The pages include no advertising or analytics scripts. Your browser selects the display language locally. As described in the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages documentation</a>, GitHub logs visitor IP addresses for security.</p><p>If you open an issue on GitHub, your username, message and attachments will be public. Keep personal information, passwords and sensitive screenshots out of your post. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details about site visits and account data.</p>
+</article>
+<section class="contact">
+  <h2>A question about privacy?</h2>
+  <p>You can ask a general question on GitHub. Issues are public, so please omit personal details and any other sensitive information.</p>
+  <div class="actions">
+    <a class="button" href="https://github.com/kidbei/winterglass-support/issues/new">Open a GitHub issue ↗</a>
+    <a href="https://github.com/kidbei/winterglass-support/issues">Browse existing issues</a>
+  </div>
+</section>
+</main>
+<footer>
+  <span>Winterglass for macOS</span>
+  <a href="index.html#en">Back to support</a>
+</footer>
+</div>
+<div class="page" id="zh" lang="zh-Hans">
+<header>
+  <a class="wordmark" href="index.html#zh"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path id="crystal-zh" d="M16 2v28M12 5l4 4 4-4m-8 22 4-4 4 4"/><use href="#crystal-zh" transform="rotate(60 16 16)"/><use href="#crystal-zh" transform="rotate(120 16 16)"/></svg>镜冬 <span>Winterglass</span></a>
+  <nav aria-label="网站导航">
+    <a href="index.html#zh">使用帮助</a>
+    <a href="privacy.html#zh" aria-current="page">隐私政策</a>
+    <a class="language" lang="en" href="#en">English</a>
+  </nav>
+</header>
+<main class="policy">
+<article>
+  <p class="kicker">镜冬 · macOS 版 1.3.0</p>
+  <h1>隐私政策</h1>
+  <p>更新于 <time datetime="2026-12-14">2026 年 12 月 14 日</time></p>
+  <p class="intro">镜冬在你的 Mac 上处理数据，无需注册或登录。应用不联网，不含广告或第三方分析服务，不跟踪你，也不会向开发者或第三方发送个人信息。</p>
+<h2>雪量如何随活动变化</h2><p>「自动调节雪量」默认开启。镜冬读取 macOS 提供的鼠标、滚动和键盘事件累计次数，结合前台应用、窗口和桌面空间的变化，估算当前的操作频率。它利用进程和窗口编号、窗口层级、可见状态和边界判断是否只剩桌面。</p><p>镜冬不读取你输入的文字或窗口标题，不截取屏幕图像，也不保存活动历史。计算所需的计数和状态暂存在内存中。点菜单栏的雪花，关闭「自动调节雪量」，即可停止采样并清除这些临时状态。</p>
+<h2>指针位置与画面互动</h2><p>「鼠标互动」使用指针位置调整视角并生成湖面涟漪。「雪花置顶」也使用指针位置，让附近的雪花淡出。两个选项独立工作。要停用这两项指针效果，请分别关闭它们。</p>
+<h2>画质和系统状态</h2><p>镜冬根据供电方式、低电量模式、电池警告和温度状态调整画质与帧率。屏幕尺寸和窗口可见状态用于安排绘制。锁屏、熄屏或休眠时，镜冬会暂停动画。</p>
+<h2>哪些内容会保留</h2><p>镜冬将色调、雪量、画质和功能开关等偏好存储在这台 Mac 上。你可以在菜单栏里随时更改。退出镜冬会停止绘制和活动采样，清除临时状态，保留偏好供下次使用。开发者没有可供查询或删除的镜冬云端个人资料。</p>
+<h2>访问网站与提交问题</h2><p>本页和帮助页由 GitHub Pages 托管，与本机应用分开运行。页面没有添加分析或广告脚本。浏览器会在本机选择显示语言。根据 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 的说明</a>，GitHub 会出于安全目的记录访问者的 IP 地址。</p><p>如果你选择在 GitHub 提交问题，账号名称、正文和附件将公开显示。请勿提交个人信息、密码或含敏感内容的截图。有关网站访问和账号数据的处理，请参阅 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
+</article>
+<section class="contact">
+  <h2>有隐私方面的问题？</h2>
+  <p>你可以在 GitHub 上公开提问。请只描述问题，不要附上个人资料或其他敏感信息。</p>
+  <div class="actions">
+    <a class="button" href="https://github.com/kidbei/winterglass-support/issues/new">在 GitHub 提交问题 ↗</a>
+    <a href="https://github.com/kidbei/winterglass-support/issues">查看已有问题</a>
+  </div>
+</section>
+</main>
+<footer>
+  <span>镜冬 · macOS 版</span>
+  <a href="index.html#zh">返回使用帮助</a>
+</footer>
+</div>
+</body>
+</html>
